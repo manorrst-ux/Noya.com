@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState, type CSSProperties } from "react";
+import Link from "next/link";
 import { analyzeTitle } from "../../lib/seo/title-score";
 
 export default function SeoStudioPage() {
@@ -38,12 +39,12 @@ export default function SeoStudioPage() {
       <aside className="sidebar">
         <div className="brand">NOYA<span>.</span>AI</div>
         <nav className="nav">
-          <a href="/">Overview</a>
-          <a href="/#ideas">Ideas</a>
-          <a className="active" href="/seo">SEO Studio</a>
-          <a href="/#pipeline">Content Pipeline</a>
-          <a href="/#schedule">Schedule</a>
-          <a href="/#integrations">Integrations</a>
+          <Link href="/">Overview</Link>
+          <Link href="/#ideas">Ideas</Link>
+          <Link className="active" href="/seo">SEO Studio</Link>
+          <Link href="/#pipeline">Content Pipeline</Link>
+          <Link href="/#schedule">Schedule</Link>
+          <Link href="/#integrations">Integrations</Link>
         </nav>
       </aside>
       <main className="main">
@@ -56,9 +57,9 @@ export default function SeoStudioPage() {
               thumbnail text before you upload.
             </div>
           </div>
-          <a className="button secondary" href="/" style={{ textDecoration: "none" }}>
+          <Link className="button secondary" href="/" style={{ textDecoration: "none" }}>
             Back to dashboard
-          </a>
+          </Link>
         </header>
 
         <section className="section">
@@ -185,10 +186,10 @@ export default function SeoStudioPage() {
         )}
       </main>
       <nav className="mobile-nav">
-        <a href="/">Overview</a>
-        <a href="/#ideas">Ideas</a>
-        <a href="/seo">SEO Studio</a>
-        <a href="/#schedule">Schedule</a>
+        <Link href="/">Overview</Link>
+        <Link href="/#ideas">Ideas</Link>
+        <Link href="/seo">SEO Studio</Link>
+        <Link href="/#schedule">Schedule</Link>
       </nav>
     </div>
   );

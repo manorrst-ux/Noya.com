@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 
 type Idea = {
   category: string;
@@ -65,7 +66,7 @@ export default function Home() {
     <aside className="sidebar">
       <div className="brand">NOYA<span>.</span>AI</div>
       <nav className="nav">
-        <a className="active" href="#">Overview</a><a href="#ideas">Ideas</a><a href="/seo">SEO Studio</a><a href="#pipeline">Content Pipeline</a><a href="#schedule">Schedule</a><a href="#analytics">Analytics</a><a href="#integrations">Integrations</a><a href="#settings">Settings</a>
+        <a className="active" href="#">Overview</a><a href="#ideas">Ideas</a><Link href="/seo">SEO Studio</Link><a href="#pipeline">Content Pipeline</a><a href="#schedule">Schedule</a><a href="#analytics">Analytics</a><a href="#integrations">Integrations</a><a href="#settings">Settings</a>
       </nav>
     </aside>
     <main className="main">
@@ -81,7 +82,7 @@ export default function Home() {
         <div className="card"><div className="muted">Publish target</div><div className="metric">8 PM</div></div>
       </section>
 
-      <section id="seo" className="section"><div className="section-title">SEO Studio</div><div className="card"><div className="row"><strong>vidIQ-style title scorer</strong><a className="button" href="/seo" style={{ textDecoration: "none" }}>Open SEO Studio</a></div><p className="muted">Score any title out of 100, get keyword and tag ideas, title alternatives and thumbnail text before you upload.</p></div></section>
+      <section id="seo" className="section"><div className="section-title">SEO Studio</div><div className="card"><div className="row"><strong>vidIQ-style title scorer</strong><Link className="button" href="/seo" style={{ textDecoration: "none" }}>Open SEO Studio</Link></div><p className="muted">Score any title out of 100, get keyword and tag ideas, title alternatives and thumbnail text before you upload.</p></div></section>
 
       <section id="pipeline" className="section"><div className="section-title">Automation pipeline</div><div className="pipeline">
         <div className="step"><strong>1 · Research</strong><span className="muted">Sources + discovery</span></div><div className="step"><strong>2 · Fact Check</strong><span className="muted">Evidence validation</span></div><div className="step"><strong>3 · Script</strong><span className="muted">Original 60-sec copy</span></div><div className="step"><strong>4 · Voice/Video</strong><span className="muted">9:16 + subtitles</span></div><div className="step"><strong>5 · Publish</strong><span className="muted">YouTube at 8 PM</span></div>
@@ -111,6 +112,6 @@ export default function Home() {
         <div className="card"><strong>Scheduler</strong><p className="muted">Daily 20:00 Qatar workflow</p><span className="status">Cron configured</span></div>
       </div></section>
     </main>
-    <nav className="mobile-nav"><a href="#">Overview</a><a href="#ideas">Ideas</a><a href="/seo">SEO Studio</a><a href="#schedule">Schedule</a></nav>
+    <nav className="mobile-nav"><a href="#">Overview</a><a href="#ideas">Ideas</a><Link href="/seo">SEO Studio</Link><a href="#schedule">Schedule</a></nav>
   </div>;
 }
