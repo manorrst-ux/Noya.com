@@ -65,7 +65,7 @@ export default function Home() {
     <aside className="sidebar">
       <div className="brand">NOYA<span>.</span>AI</div>
       <nav className="nav">
-        <a className="active" href="#">Overview</a><a href="#ideas">Ideas</a><a href="#pipeline">Content Pipeline</a><a href="#schedule">Schedule</a><a href="#analytics">Analytics</a><a href="#integrations">Integrations</a><a href="#settings">Settings</a>
+        <a className="active" href="#">Overview</a><a href="#ideas">Ideas</a><a href="/seo">SEO Studio</a><a href="#pipeline">Content Pipeline</a><a href="#schedule">Schedule</a><a href="#analytics">Analytics</a><a href="#integrations">Integrations</a><a href="#settings">Settings</a>
       </nav>
     </aside>
     <main className="main">
@@ -81,6 +81,8 @@ export default function Home() {
         <div className="card"><div className="muted">Publish target</div><div className="metric">8 PM</div></div>
       </section>
 
+      <section id="seo" className="section"><div className="section-title">SEO Studio</div><div className="card"><div className="row"><strong>vidIQ-style title scorer</strong><a className="button" href="/seo" style={{ textDecoration: "none" }}>Open SEO Studio</a></div><p className="muted">Score any title out of 100, get keyword and tag ideas, title alternatives and thumbnail text before you upload.</p></div></section>
+
       <section id="pipeline" className="section"><div className="section-title">Automation pipeline</div><div className="pipeline">
         <div className="step"><strong>1 · Research</strong><span className="muted">Sources + discovery</span></div><div className="step"><strong>2 · Fact Check</strong><span className="muted">Evidence validation</span></div><div className="step"><strong>3 · Script</strong><span className="muted">Original 60-sec copy</span></div><div className="step"><strong>4 · Voice/Video</strong><span className="muted">9:16 + subtitles</span></div><div className="step"><strong>5 · Publish</strong><span className="muted">YouTube at 8 PM</span></div>
       </div></section>
@@ -89,7 +91,7 @@ export default function Home() {
         <div className="row"><div className="section-title">Viral idea engine</div><span className="status">{message}</span></div>
         <div className="row" style={{ marginBottom: 16 }}>
           <select value={category} onChange={(e) => setCategory(e.target.value)} aria-label="Idea category">
-            <option value="all">All categories</option><option value="world-news">World News</option><option value="viral">Viral Stories</option><option value="ai-tech">AI & Tech</option><option value="facts">Interesting Facts</option><option value="mystery">Mystery</option><option value="history">History</option>
+            <option value="all">All categories</option><option value="world-news">World News</option><option value="viral">Viral Stories</option><option value="ai-tech">AI &amp; Tech</option><option value="facts">Interesting Facts</option><option value="mystery">Mystery</option><option value="history">History</option>
           </select>
         </div>
         <div className="ideas">{visibleIdeas.map((idea) => <article className="idea" key={`${idea.category}-${idea.title}`}>
@@ -109,6 +111,6 @@ export default function Home() {
         <div className="card"><strong>Scheduler</strong><p className="muted">Daily 20:00 Qatar workflow</p><span className="status">Cron configured</span></div>
       </div></section>
     </main>
-    <nav className="mobile-nav"><a href="#">Overview</a><a href="#ideas">Ideas</a><a href="#schedule">Schedule</a><a href="#analytics">Analytics</a></nav>
+    <nav className="mobile-nav"><a href="#">Overview</a><a href="#ideas">Ideas</a><a href="/seo">SEO Studio</a><a href="#schedule">Schedule</a></nav>
   </div>;
 }
