@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type CSSProperties } from "react";
 import { analyzeTitle } from "../../lib/seo/title-score";
 
 export default function SeoStudioPage() {
@@ -23,7 +23,7 @@ export default function SeoStudioPage() {
     }
   }
 
-  const inputStyle: React.CSSProperties = {
+  const inputStyle: CSSProperties = {
     width: "100%",
     background: "#0b111d",
     border: "1px solid #202b40",
